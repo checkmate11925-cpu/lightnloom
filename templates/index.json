@@ -1,0 +1,143 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero-slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slide-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Black_Modern_Grand_Opening_Store_Outdoor_Banner1.png",
+            "image_overlay_opacity": 10,
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-right",
+            "text_alignment": "left",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        }
+      },
+      "block_order": [
+        "slide-0"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "dots",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "all-products": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "all",
+        "products_to_show": 25,
+        "title": "<strong>Best Sellers</strong>",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "subtitle",
+        "columns_desktop": 3,
+        "enable_desktop_slider": false,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_rating": true,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "176328553572483dc8": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn_HD9aVL": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_jWqagQ": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Free returns</strong>",
+            "text": "<p>If there is any damage or you get a wrong order you can exchange it with any other article.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Xwcftz": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Nationwide Shipping</strong>",
+            "text": "<p>Enjoy nationwide shipping on our selection of premium products. Experience convenience and quality delivered to your doorstep.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_UKehCV": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>24/7 support</strong>",
+            "text": "<p>Enjoy reliable customer service available anytime, anywhere. Our 24/7 support ensures your needs are always met.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_jWqagQ",
+        "column_Xwcftz",
+        "column_UKehCV"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero-slideshow",
+    "all-products",
+    "176328553572483dc8",
+    "multicolumn_HD9aVL"
+  ]
+}

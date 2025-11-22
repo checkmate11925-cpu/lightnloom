@@ -1,0 +1,118 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "17631791644982fdd8": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_6684412_NzFDUB": {
+          "type": "ai_gen_block_6684412",
+          "settings": {
+            "container_width": 1400,
+            "padding_top": 35,
+            "padding_bottom": 35,
+            "section_spacing": 35,
+            "background_color": "#ffffff",
+            "text_color": "#121212",
+            "heading_color": "#121212",
+            "link_color": "#121212",
+            "link_hover_color": "#242833",
+            "divider_color": "#121212",
+            "divider_thickness": 1,
+            "heading_size": 16,
+            "heading_transform": "uppercase",
+            "link_size": 14,
+            "text_size": 14,
+            "show_column_1": true,
+            "column_1_title": "About Us",
+            "column_1_content": "<p>We are a premium clothing brand dedicated to quality and style.</p>",
+            "show_column_2": false,
+            "column_2_title": "Quick Links",
+            "column_2_link_1_text": "Shop",
+            "column_2_link_1_url": "",
+            "column_2_link_2_text": "About",
+            "column_2_link_2_url": "",
+            "column_2_link_3_text": "Contact",
+            "column_2_link_3_url": "",
+            "column_2_link_4_text": "FAQ",
+            "column_2_link_4_url": "",
+            "column_2_link_5_text": "",
+            "column_2_link_5_url": "",
+            "show_column_3": true,
+            "column_3_title": "Customer Care",
+            "column_3_link_1_text": "Shipping Policy",
+            "column_3_link_1_url": "",
+            "column_3_link_2_text": "Return Policy",
+            "column_3_link_2_url": "",
+            "column_3_link_3_text": "Privacy Policy",
+            "column_3_link_3_url": "",
+            "column_3_link_4_text": "Terms of Service",
+            "column_3_link_4_url": "",
+            "column_3_link_5_text": "",
+            "column_3_link_5_url": "",
+            "show_column_4": true,
+            "column_4_title": "Contact Us",
+            "show_contact_phone": true,
+            "contact_phone": "+92 322 4252459",
+            "show_contact_email": true,
+            "contact_email": "lightandloom.official@gmail.com",
+            "show_contact_address": true,
+            "contact_address": "Lahore, Pakistan",
+            "show_social": true,
+            "social_facebook": "https://www.facebook.com/lightnloom",
+            "social_instagram": "https://www.instagram.com/lightnloom.official",
+            "social_twitter": "",
+            "social_youtube": "https://www.youtube.com/@Lightnloom",
+            "social_tiktok": "",
+            "social_icon_size": 40,
+            "social_bg_color": "#333333",
+            "social_bg_hover_color": "#ffffff",
+            "social_icon_color": "#ffffff",
+            "social_icon_hover_color": "#121212",
+            "social_border_radius": 50,
+            "copyright_text": "© 2025 Light & Loom. All rights reserved.",
+            "copyright_size": 14,
+            "copyright_color": "#999999",
+            "show_payment_icons": true
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_6684412_NzFDUB"
+      ],
+      "settings": {}
+    },
+    "footer": {
+      "type": "footer",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-4",
+        "newsletter_enable": true,
+        "newsletter_heading": "<em>Get Exclusive Offers</em>",
+        "enable_follow_on_shop": false,
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": false,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 28,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "17631791644982fdd8",
+    "footer"
+  ]
+}
